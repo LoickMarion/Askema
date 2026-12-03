@@ -10,7 +10,7 @@ Askema is a desktop app that generates printable math worksheets as PDFs. Pick t
 | --- | --- | --- |
 | Windows | `Askema-<version>.msi` | Run the installer. |
 | Ubuntu / Debian | `askema_<version>_amd64.deb` | `sudo apt install ./askema_<version>_amd64.deb`. Built on Ubuntu 24.04, so it needs a similarly recent system. |
-| macOS | Coming soon | |
+| macOS (Apple Silicon) | `Askema-<version>-arm64.dmg` | Open the disk image and drag Askema to Applications. The app isn't notarized, so the first time you open it macOS asks you to confirm: go to System Settings > Privacy & Security and click "Open Anyway". Or install with Homebrew: `brew tap loickmarion/askema https://github.com/LoickMarion/askema` then `brew install --cask askema`. Step-by-step help: https://askemamath.com |
 
 Askema works offline and bundles everything it needs to produce PDFs. It collects no data and never contacts a server.
 
