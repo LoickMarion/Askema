@@ -11,6 +11,8 @@ cask "askema" do
   depends_on macos: ">= :ventura"
 
   app "Askema.app"
+  service "Make PDF with Askema.workflow"
+
 
   # the app is signed ad hoc, not notarized: clear the quarantine flag so the first launch isn't blocked
   postflight do
